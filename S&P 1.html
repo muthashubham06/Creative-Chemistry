@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Perovskite Properties</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+body{
+    background:url("https://thumbs.dreamstime.com/b/old-chemistry-laboratory-background-23697914.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:#0f172a;
+}
+
+/* ===== HEADER ===== */
+header{
+    background:linear-gradient(90deg,#005bbb,#003f7d);
+    color:white;
+    text-align:center;
+    padding:22px;
+    font-size:32px;
+    font-weight:700;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    background:#033a73;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    padding:12px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    padding:6px 10px;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown{
+    position:relative;
+}
+
+.dropdown-btn{
+    cursor:pointer;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:120%;
+    left:0;
+    background:white;
+    min-width:180px;
+    border-radius:8px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a{
+    display:block;
+    padding:12px 16px;
+    color:#003f7d;
+    font-weight:600;
+}
+
+.dropdown-content a:hover{
+    background:#f1f5f9;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+/* ===== MAIN CARD ===== */
+.main-card{
+    background:white;
+    max-width:1200px;
+    margin:50px auto;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title{
+    font-size:30px;
+    color:#003f7d;
+    margin-bottom:30px;
+    padding-left:14px;
+    border-left:5px solid #003f7d;
+    font-weight:700;
+}
+
+/* ===== PROPERTIES GRID ===== */
+.properties-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:24px;
+}
+
+/* ===== PROPERTY CARD (VISIBLE BOUNDARY) ===== */
+.property-card{
+    background:#f8fafc;
+    padding:22px;
+    border-radius:12px;
+
+    /* highlighted boundary */
+    border:2px solid #b6c8e6;
+
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    transition:transform 0.3s ease, border-color 0.3s ease;
+}
+
+.property-card:hover{
+    transform:translateY(-5px);
+    border-color:#003f7d;
+}
+
+.property-card h3{
+    font-size:18px;
+    font-weight:700;
+    color:#003f7d;
+    margin-bottom:10px;
+}
+
+.property-card p{
+    font-size:15px;
+    line-height:1.6;
+    color:#1e293b;
+}
+
+/* ===== STRUCTURE LAYOUT ===== */
+.structure-layout{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+.structure-text{
+    flex:2;
+}
+
+.structure-content h3{
+    color:#003f7d;
+    margin-top:20px;
+    margin-bottom:8px;
+    font-size:20px;
+}
+
+.structure-content p{
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:10px;
+}
+
+.structure-content ul{
+    margin-left:20px;
+    margin-bottom:15px;
+}
+
+.structure-content li{
+    margin-bottom:8px;
+    font-size:15.5px;
+}
+
+/* ===== STRUCTURE IMAGES ===== */
+.structure-images{
+    flex:1;
+    background:#f1f5f9;
+    padding:20px;
+    border-radius:14px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    box-shadow:0 8px 22px rgba(0,0,0,0.08);
+}
+
+.structure-images img{
+    width:100%;
+    height:180px;
+    object-fit:contain;
+    background:white;
+    padding:12px;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* ===== TOP BUTTON ===== */
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#003f7d;
+    color:white;
+    border:none;
+    padding:10px 14px;
+    border-radius:6px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
+
+<header>Perovskite</header>
+
+<nav>
+    <a href="index.html">Introduction</a>
+    <a href="COs.html">Course Outcomes</a>
+
+    <div class="dropdown">
+        <a class="dropdown-btn">Perovskite ▾</a>
+        <div class="dropdown-content">
+            <a href="Perovskite.html">Introduction</a>
+            <a href="S&P%201.html">Structure and Properties</a>
+            <a href="Application%201.html">Applications</a>
+            
+        </div>
+    </div>
+ <div class="dropdown">
+        <a href="#">YBCO ▾</a>
+        <div class="dropdown-content">
+            <a href="Compound%202.html">Introduction</a>
+            <A href="S&P%202.html">Structure and Properties</a>
+            <a href="Application%202.html">Applications</a>
+        </div>
+    </div>
+
+
+    <a href="Achievements.html">Achievements</a>
+    <a href="contact.html">Quiz</a>
+</nav>
+
+<!-- ===== PROPERTIES SECTION ===== -->
+<section class="main-card">
+<h2 class="section-title">Properties of Perovskite</h2>
+
+<div class="properties-grid">
+    <div class="property-card"><h3>Crystal Structure</h3><p>ABO₃ structure with cubic, tetragonal, or orthorhombic symmetry.</p></div>
+    <div class="property-card"><h3>Electrical Properties</h3><p>Can behave as conductors, semiconductors, insulators, or superconductors.</p></div>
+    <div class="property-card"><h3>Ferroelectricity</h3><p>Exhibits reversible spontaneous electric polarization.</p></div>
+    <div class="property-card"><h3>Dielectric Constant</h3><p>Very high dielectric constant, ideal for capacitors.</p></div>
+    <div class="property-card"><h3>Magnetic Properties</h3><p>May show ferro-, antiferro-, or paramagnetic behavior.</p></div>
+    <div class="property-card"><h3>Optical Properties</h3><p>High absorption coefficient and tunable band gap.</p></div>
+    <div class="property-card"><h3>Thermal Stability</h3><p>Stable at high temperatures, especially oxide perovskites.</p></div>
+    <div class="property-card"><h3>Chemical Flexibility</h3><p>Ion substitution and oxygen vacancies tune properties.</p></div>
+</div>
+</section>
+
+<!-- ===== STRUCTURE SECTION ===== -->
+<section class="main-card">
+<h2 class="section-title">Structure of Perovskite</h2>
+
+<div class="structure-layout">
+
+<div class="structure-text structure-content">
+<p>
+Perovskite materials possess a characteristic crystal structure with the general formula
+<strong>ABO₃</strong>, where A and B are cations of different sizes and O represents oxygen.
+</p>
+
+<h3>Unit Cell Arrangement</h3>
+<ul>
+<li><strong>A-site cation:</strong> Large ion located at the corners of the cubic unit cell.</li>
+<li><strong>B-site cation:</strong> Smaller ion located at the center of the unit cell.</li>
+<li><strong>Oxygen ions:</strong> Positioned at the face centers forming BO₆ octahedra.</li>
+</ul>
+
+<h3>Coordination Geometry</h3>
+<ul>
+<li>A-site ion is 12-fold coordinated with oxygen.</li>
+<li>B-site ion is 6-fold coordinated, forming an octahedral structure.</li>
+</ul>
+
+<h3>Structural Distortions</h3>
+<p>
+Due to ionic size mismatch, the ideal cubic structure may distort into tetragonal or
+orthorhombic forms, influencing electrical, magnetic, and ferroelectric properties.
+</p>
+
+<h3>Structural Flexibility</h3>
+<p>
+The structure allows easy ion substitution and oxygen vacancies, making it highly versatile.
+</p>
+</div>
+
+<div class="structure-images">
+    <img src="C:\Users\JATIN\Desktop\Screenshot 2026-02-09 091759.png">
+    <a href="https://www.chemtube3d.com/_perovskitefinal/"><img src="C:\Users\JATIN\Downloads\WhatsApp Image 2026-02-10 at 6.04.25 AM.jpeg"></a>
+</div>
+
+</div>
+</section>
+
+</body>
+</html>
