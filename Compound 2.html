@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<head>
+<title>Superconductors</title>
+
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background:url("https://i.pinimg.com/564x/5e/21/da/5e21dad35ec9a1f6064763f325408849.jpg");
+    color: #172554;
+    line-height: 1.65;
+  }
+
+  header {
+    background: linear-gradient(90deg,#005bbb,#003f7d);
+    color: white;
+    padding: 22px 16px;
+    text-align: center;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    background: #023a75;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  nav a:hover {
+    background: rgba(255,255,255,0.08);
+    text-decoration: underline;
+  }
+
+  /* ===== DROPDOWN ===== */
+  .dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 160px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    z-index: 100;
+  }
+
+  .dropdown-content a {
+    color: #003f7d;
+    padding: 12px 16px;
+    display: block;
+    font-weight: 600;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+  /* ===== CONTENT CARD ===== */
+  section.card {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(9,30,66,0.08);
+    margin: 40px auto;
+    max-width: 1100px;
+  }
+
+  .content-grid {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    gap: 30px;
+    align-items: stretch;
+  }
+
+  /* ===== HEADINGS ===== */
+  h2.section-title {
+    color: #003f7d;
+    font-size: 28px;
+    margin-bottom: 18px;
+    padding-left: 12px;
+    border-left: 4px solid #003f7d;
+  }
+
+  h3.sub-title {
+    color: #003f7d;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    padding-left: 10px;
+    border-left: 3px solid #003f7d;
+  }
+
+  p {
+    margin-bottom: 14px;
+    font-size: 16px;
+  }
+
+  /* ===== IMAGE GRID (SINGLE IMAGE) ===== */
+  .image-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    height: 100%;
+  }
+
+  .image-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  #topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 14px;
+    background: #003f7d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+</style>
+</head>
+
+<body>
+
+<button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Top</button>
+
+<header>
+  <h1>YBCO Superconductor</h1>
+</header>
+
+<nav>
+  <a href="index.html">Introduction</a>
+  <a href="COs.html">Course Outcomes</a>
+
+  <div class="dropdown">
+    <a href="#">Perovskite▾</a>
+    <div class="dropdown-content">
+      <a href="Perovskite.html">Introduction</a>
+      <a href="S&P%201.html">Structure and Properties</a>
+      <a href="Application%201.html">Applications</a>
+    </div>
+  </div>
+
+  <div class="dropdown">
+    <a href="#">YBCO▾</a>
+    <div class="dropdown-content">
+      <a href="Compound%202.html">Introduction</a>
+      <a href="S&P%202.html">Structure and Properties</a>
+      <a href="Application%202.html">Applications</a>
+    </div>
+  </div>
+
+  <a href="Achievements.html">Achievements</a>
+  <a href="contact.html">Quiz</a>
+</nav>
+
+<section class="card" id="ybco">
+
+  <div class="content-grid">
+
+    <!-- LEFT TEXT -->
+    <div>
+    
+      <h3 class="sub-title">Introduction</h3>
+      <p>
+        Discovered in early 1987,<b>Yttrium Barium Copper Oxide (YBa₂Cu₃O₇₋δ)</b>, commonly known as
+        <b>YBCO</b>, is a high-temperature superconducting ceramic material.
+        It belongs to the family of cuprate superconductors and exhibits
+        superconductivity at temperatures above 77 K.
+      </p>
+
+      <h3 class="sub-title">Crystal Structure</h3>
+      <p>
+        YBCO has a <b>layered perovskite-related orthorhombic structure</b>.
+        Its unit cell consists of alternating <b>CuO₂ planes</b>,
+        <b>Cu–O chains</b>, <b>BaO layers</b>, and <b>yttrium layers</b>.
+        The CuO₂ planes are primarily responsible for superconducting behavior.
+      </p>
+
+      <h3 class="sub-title">Role of YBCO in Superconductors</h3>
+      <p>
+        The layered crystal structure of YBCO enables efficient charge transport
+        through the CuO₂ planes. The Cu–O chains act as charge reservoirs, while
+        oxygen deficiency (δ) controls carrier concentration and directly affects
+        the superconducting transition temperature.
+      </p>
+    </div>
+
+    <!-- RIGHT SINGLE IMAGE -->
+    <div class="image-grid">
+      <img src="https://image2url.com/r2/default/images/1770787644554-d1ac20a5-0471-4d6f-9533-4b31839a6e25.jpeg">
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

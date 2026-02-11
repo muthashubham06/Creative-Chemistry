@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<head>
+<title>Superconductors</title>
+
+<style>
+  /* ====== Reset & base ====== */
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background:url("https://www.skillshub.com/wp-content/uploads/2023/08/learning-outcomes.jpg");
+    color: #172554;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  header {
+    background: linear-gradient(90deg,#005bbb,#003f7d);
+    color: white;
+    padding: 22px 16px;
+    text-align: center;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;              /* FIX */
+    gap: 18px;
+    background: #023a75;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 6px;
+    display: inline-flex;             /* FIX */
+    align-items: center;              /* FIX */
+    transition: background .2s, transform .12s;
+  }
+
+  nav a:hover {
+    background: rgba(255,255,255,0.08);
+    transform: translateY(-2px);
+    text-decoration: underline;
+  }
+
+  /* ===== DROPDOWN ===== */
+  .dropdown {
+    position: relative;
+    display: flex;                    /* FIX */
+    align-items: center;              /* FIX */
+  }
+
+  .dropdown > a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    transition: background .2s, transform .12s;
+  }
+
+  .dropdown > a:hover {
+    background: rgba(255,255,255,0.08);
+    transform: translateY(-2px);
+    text-decoration: underline;
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    min-width: 160px;
+    border-radius: 6px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    z-index: 100;
+  }
+
+  .dropdown-content a {
+    color: #003f7d;
+    padding: 10px 14px;
+    display: block;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .dropdown-content a:hover {
+    background: #f1f5f9;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+  /* ===== CONTENT CARD ===== */
+  section.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(9,30,66,0.06);
+    margin: 40px auto;
+    max-width: 1100px;
+  }
+
+  h2.section-title {
+    color: #003f7d;
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  /* ===== TOP BUTTON ===== */
+  #topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 14px;
+    background: #003f7d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+</style>
+</head>
+
+<body>
+
+<button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Top</button>
+
+<header>
+  <h1>Advance Engineering Materials</h1>
+</header>
+
+<nav>
+  <a href="index.html">Introduction</a>
+  <a href="COs.html">Course Outcomes</a>
+
+  <!-- ACHIEVEMENTS DROPDOWN -->
+  <div class="dropdown">
+    <a href="#">Perovskite ▾</a>
+    <div class="dropdown-content">
+      <a href="Perovskite.html">Introduction</a>
+      <A href="S&P%201.html">Structure and Properties</a>
+      <a href="Application%201.html">Applications</a>
+    </div>
+  </div>
+ <div class="dropdown">
+        <a href="#">YBCO ▾</a>
+        <div class="dropdown-content">
+            <a href="Compound%202.html">Introduction</a>
+            <A href="S&P%202.html">Structure and Properties</a>
+            <a href="Application%202.html">Applications</a>
+        </div>
+    </div>
+
+
+  <a href="Achievements.html">Achievements</a>
+  <a href="contact.html">Quiz</a>
+</nav>
+
+<section id="achievements" class="card">
+  <h2 class="section-title">Course Outcomes:-</h2>
+
+  <p style="font-size: 17px; line-height: 1.6;">
+    These topic successfully teaches students with information on properties and
+    applications of modern engineering materials
+  </p>
+
+  <p>
+    Thus the <b>Course Outcome 1 (CO1)</b> correlates molecular structures and
+    properties of materials with engineering applications.
+  </p>
+
+  <h2>What will we learn from CO1??</h2>
+
+  <ul style="font-size: 17px; line-height: 1.6;">
+    <li><b>Analyze how the structural characteristics of novel materials influence their physical, chemical, thermal and mechanical properties.</b></li>
+    <li><b>Apply knowledge of advanced molecular systems and non materials to design or improve materials for targeted applications.</b></li>
+    <li><b>Evaluate polymer structures, thermal behaviours and molecular weights to predict performance in engineering, medical and environmental applications.</b></li>
+    <li><b>Assess the use of smart materials such as Shape Memory Alloys in aerospace, biomedical and engineering applications.</b></li>
+  </ul>
+
+  <p style="margin-top: 15px; font-style: italic;">
+    <b>“Chemistry is not torture but instead the amazing and beautiful science of stuff.” – Hank Green</b>
+  </p>
+</section>
+
+</body>
+</html>
